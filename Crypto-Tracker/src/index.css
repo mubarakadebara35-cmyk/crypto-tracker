@@ -121,7 +121,7 @@ h4 {
 
 ::-webkit-scrollbar {
   width: 10px;
-  height: 10px;
+  height: 9px;
 }
 
 ::-webkit-scrollbar-thumb {
