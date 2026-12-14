@@ -997,7 +997,7 @@ function Footer() {
   return (
     <footer className="footer">
       <div className="footer-inner">
-        <span>© {new Date().getFullYear()} CoinPulse. Prices may be delayed and are not financial advice.</span>
+        <span>© {new Date().getFullYear()} CoinPulse. Prices may be delayed and are not financial advice.Built by Adebara Mubaraq</span>
         <span>
           Market data by{' '}
           <a href="https://www.coingecko.com" target="_blank" rel="noreferrer">
